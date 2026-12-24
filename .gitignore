@@ -1,0 +1,4 @@
+*.apk
+.hopweb/
+.DS_Store
+*.bak
